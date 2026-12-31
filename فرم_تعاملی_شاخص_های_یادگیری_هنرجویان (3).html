@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>شاخص‌های میزان یادگیری هنرجویان</title>
+<style>
+@font-face{font-family:Vazirmatn;src:local("Vazirmatn"),local("Tahoma")}
+:root{--ink:#202938;--line:#cbd3df;--accent:#245b78;--soft:#f2f6f8}
+*{box-sizing:border-box}
+body{margin:0;background:#eef2f5;color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.8}
+.page{max-width:1050px;margin:24px auto;padding:34px;background:#fff;border:1px solid #e1e6eb;border-radius:14px;box-shadow:0 8px 28px #24344712}
+.bism{ text-align:center;font-weight:700;margin:0 0 18px}
+h1{font-size:24px;text-align:center;margin:0 0 24px;color:#183c50}
+.info{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:20px}
+.info label{font-size:14px;color:#526170}
+.info input{display:block;width:100%;margin-top:5px;border:1px solid var(--line);border-radius:7px;padding:9px;font:inherit;background:#fff}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:760px}
+th,td{border:1px solid #8795a3;padding:9px 10px;vertical-align:middle}
+thead th{background:#eaf1f5;text-align:center;font-weight:700}
+th.indicator{width:58%;text-align:right}
+th.level{width:8%;font-size:14px}
+td.indicator{text-align:right}
+td.approach{font-weight:700;text-align:center;width:10%;background:#f7f9fa}
+td.choice{text-align:center;width:8%;padding:7px 2px}
+.choice label{display:flex;justify-content:center;align-items:center;min-height:30px;cursor:pointer}
+input[type=radio]{width:19px;height:19px;accent-color:var(--accent);cursor:pointer}
+.note-title{font-weight:700;margin:20px 0 8px}
+textarea{width:100%;min-height:130px;resize:vertical;border:1px solid var(--line);border-radius:8px;padding:12px;font:inherit;line-height:1.9}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+button{border:0;border-radius:8px;padding:10px 18px;font:inherit;font-weight:700;cursor:pointer}
+.primary{background:var(--accent);color:white}
+.secondary{background:#e9eef2;color:#263746}
+.hint{font-size:13px;color:#647383;margin-top:12px}
+@media(max-width:650px){.page{margin:0;padding:18px 12px;border-radius:0}.info{grid-template-columns:1fr}h1{font-size:20px}}
+@media print{
+ @page{size:A4 landscape;margin:10mm}
+ body{background:#fff;font-size:10.5pt}
+ .page{max-width:none;margin:0;padding:0;border:0;box-shadow:none}
+ .actions,.hint{display:none!important}
+ h1{font-size:17pt;margin-bottom:12px}
+ .bism{margin-bottom:8px}
+ .info{margin-bottom:10px;gap:8px}
+ .info input{border:0;border-bottom:1px solid #777;border-radius:0;padding:2px}
+ th,td{padding:5px 6px}
+ textarea{min-height:85px;border:1px solid #777}
+}
+</style>
+</head>
+<body>
+<main class="page">
+<p class="bism">به نام خدا</p>
+<h1>شاخص‌های میزان یادگیری هنرجویان</h1>
+
+<div class="table-wrap">
+<table>
+<thead><tr>
+<th>رویکرد</th><th class="indicator">شاخص</th>
+<th class="level">کم</th><th class="level">متوسط</th><th class="level">زیاد</th><th class="level">خیلی زیاد</th>
+</tr></thead>
+<tbody id="items">
+<tr><td class="approach" rowspan="12">شایستگی حرفه‌ای</td><td class="indicator">میزان تأثیر تدریس (آموزش راه و روش انجام کار) هنرآموز در یادگیری موضوع</td><td class="choice"><label><input type="radio" name="r1" value="کم" aria-label="کم"></label></td><td class="choice"><label><input type="radio" name="r1" value="متوسط" aria-label="متوسط"></label></td><td class="choice"><label><input type="radio" name="r1" value="زیاد" aria-label="زیاد"></label></td><td class="choice"><label><input type="radio" name="r1" value="خیلی زیاد" aria-label="خیلی زیاد"></label></td></tr>
+<tr><td class="indicator">نوع فعالیت کارگاهی (کار تمرینی) در یادگیری شما چه میزان تأثیر داشته است؟</td><td class="choice"><label><input type="radio" name="r2" value="کم"></label></td><td class="choice"><label><input type="radio" name="r2" value="متوسط"></label></td><td class="choice"><label><input type="radio" name="r2" value="زیاد"></label></td><td class="choice"><label><input type="radio" name="r2" value="خیلی زیاد"></label></td></tr>
+<tr><td class="indicator">میزان تأثیر مشارکت و مباحثه در یادگیری موضوع</td><td class="choice"><label><input type="radio" name="r3" value="کم"></label></td><td class="choice"><label><input type="radio" name="r3" value="متوسط"></label></td><td class="choice"><label><input type="radio" name="r3" value="زیاد"></label></td><td class="choice"><label><input type="radio" name="r3" value="خیلی زیاد"></label></td></tr>
+<tr><td class="indicator">میزان تأثیر تدریس موضوع درس توسط شما در یادگیری موضوع</td><td class="choice"><label><input type="radio" name="r4" value="کم"></label></td><td class="choice"><label><input type="radio" name="r4" value="متوسط"></label></td><td class="choice"><label><input type="radio" name="r4" value="زیاد"></label></td><td class="choice"><label><input type="radio" name="r4" value="خیلی زیاد"></label></td></tr>
+<tr><td class="indicator">نحوه ارائه مطالب و نوع بیان هنرآموز در یادگیری موضوع</td><td class="choice"><label><input type="radio" name="r5" value="کم"></label></td><td class="choice"><label><input type="radio" name="r5" value="متوسط"></label></td><td class="choice"><label><input type="radio" name="r5" value="زیاد"></label></td><td class="choice"><label><input type="radio" name="r5" value="خیلی زیاد"></label></td></tr>
+<tr><td class="indicator">میزان تأثیر پرسش، پاسخ‌هایی که مطرح شد، در یادگیری موضوع</td><td class="choice"><label><input type="radio" name="r6" value="کم"></label></td><td class="choice"><label><input type="radio" name="r6" value="متوسط"></label></td><td class="choice"><label><input type="radio" name="r6" value="زیاد"></label></td><td class="choice"><label><input type="radio" name="r6" value="خیلی زیاد"></label></td></tr>
+<tr><td class="indicator">میزان تأثیر انجام دادن کار توسط شما در یادگیری موضوع</td><td class="choice"><label><input type="radio" name="r7" value="کم"></label></td><td class="choice"><label><input type="radio" name="r7" value="متوسط"></label></td><td class="choice"><label><input type="radio" name="r7" value="زیاد"></label></td><td class="choice"><label><input type="radio" name="r7" value="خیلی زیاد"></label></td></tr>
+<tr><td class="indicator">میزان تأثیر استفاده از دیگر رسانه‌ها در یادگیری موضوع</td><td class="choice"><label><input type="radio" name="r8" value="کم"></label></td><td class="choice"><label><input type="radio" name="r8" value="متوسط"></label></td><td class="choice"><label><input type="radio" name="r8" value="زیاد"></label></td><td class="choice"><label><input type="radio" name="r8" value="خیلی زیاد"></label></td></tr>
+<tr><td class="indicator">میزان فهم شما از چالش و مسئله اصلی موضوع درس</td><td class="choice"><label><input type="radio" name="r9" value="کم"></label></td><td class="choice"><label><input type="radio" name="r9" value="متوسط"></label></td><td class="choice"><label><input type="radio" name="r9" value="زیاد"></label></td><td class="choice"><label><input type="radio" name="r9" value="خیلی زیاد"></label></td></tr>
+<tr><td class="indicator">میزان تأثیر محتوای درس ارائه‌شده به‌منظور خلق ایده، نوآوری و حل مسائل</td><td class="choice"><label><input type="radio" name="r10" value="کم"></label></td><td class="choice"><label><input type="radio" name="r10" value="متوسط"></label></td><td class="choice"><label><input type="radio" name="r10" value="زیاد"></label></td><td class="choice"><label><input type="radio" name="r10" value="خیلی زیاد"></label></td></tr>
+<tr><td class="indicator">با تغییر نوع کار، توانایی انجام کار جدید (نسبت به موضوعی که یاد گرفته‌اید) را دارید؟</td><td class="choice"><label><input type="radio" name="r11" value="کم"></label></td><td class="choice"><label><input type="radio" name="r11" value="متوسط"></label></td><td class="choice"><label><input type="radio" name="r11" value="زیاد"></label></td><td class="choice"><label><input type="radio" name="r11" value="خیلی زیاد"></label></td></tr>
+<tr><td class="indicator">در محیط واقعی کار (کارخانه، شرکت و ...) توانایی انجام این کار را دارید؟</td><td class="choice"><label><input type="radio" name="r12" value="کم"></label></td><td class="choice"><label><input type="radio" name="r12" value="متوسط"></label></td><td class="choice"><label><input type="radio" name="r12" value="زیاد"></label></td><td class="choice"><label><input type="radio" name="r12" value="خیلی زیاد"></label></td></tr>
+</tbody>
+</table>
+</div>
+<p class="note-title">اگر توضیحی راجع به نحوه تدریس دارید، بنویسید:</p>
+<textarea placeholder="نظر، پیشنهاد یا توضیح خود را اینجا بنویسید..."></textarea>
+<div class="actions">
+<button class="primary" onclick="window.print()">چاپ / ذخیره به صورت PDF</button>
+<button class="secondary" onclick="if(confirm('همه پاسخ‌ها و نوشته‌ها پاک شوند؟')){document.querySelectorAll('input[type=radio]').forEach(x=>x.checked=false);document.querySelectorAll('input[type=text],textarea').forEach(x=>x.value='')}">پاک کردن پاسخ‌ها</button>
+</div>
+<p class="hint">پس از تکمیل فرم، روی «چاپ / ذخیره به صورت PDF» بزنید و در پنجره چاپ، گزینه «ذخیره به‌صورت PDF» را انتخاب کنید. در گوشی نیز می‌توانید از منوی چاپ مرورگر، فایل PDF بسازید.</p>
+</main>
+</body>
+</html>
